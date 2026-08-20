@@ -1,0 +1,13 @@
+interface:
+  display_name: 授信收入真实性核查助手
+  short_description: 面向银行客户经理的收入真实性核查与授信调查底稿助手
+  default_prompt: 使用 $verify-credit-revenue 核查这家授信客户的收入真实性，并给出调查与授信建议。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,24 @@
+{
+  "risk_factors": {
+    "counterparty": 0.5,
+    "commercial_substance": 0.5,
+    "delivery": 0.5,
+    "payment_independence": 0.75,
+    "financial_consistency": 0.75,
+    "operating_capacity": 0.75,
+    "related_party_governance": 0.5,
+    "subsequent_events": 0.25
+  },
+  "evidence_status": {
+    "financial_tax": 0.7,
+    "contracts_orders": 0.4,
+    "invoices": 0.7,
+    "delivery": 0.4,
+    "bank_flows": 1.0,
+    "counterparty_verification": 0.2,
+    "operating_data": 0.4,
+    "subsequent_events": 0.2,
+    "fieldwork": 0.2
+  },
+  "a_level_evidence": []
+}
